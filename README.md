@@ -13,15 +13,15 @@
   <!--START_SECTION:waka-->
 
 ```txt
-From: 24 December 2024 - To: 24 December 2026
+From: 24 December 2024 - To: 25 December 2026
 
-Total Time: 631 hrs 40 mins
+Total Time: 634 hrs 22 mins
 
-TypeScript                         170 hrs 33 mins       ██████▒░░░░░░░░░░░░░░░░░░   25.89 %
-JavaScript                         98 hrs 4 mins         ███▓░░░░░░░░░░░░░░░░░░░░░   14.89 %
-Java                               59 hrs 38 mins        ██▒░░░░░░░░░░░░░░░░░░░░░░   09.05 %
-C++                                52 hrs 25 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.96 %
-TeX                                45 hrs 7 mins         █▓░░░░░░░░░░░░░░░░░░░░░░░   06.85 %
+TypeScript                         171 hrs 58 mins       ██████▓░░░░░░░░░░░░░░░░░░   26.00 %
+JavaScript                         98 hrs 6 mins         ███▓░░░░░░░░░░░░░░░░░░░░░   14.83 %
+Java                               59 hrs 38 mins        ██▒░░░░░░░░░░░░░░░░░░░░░░   09.02 %
+C++                                52 hrs 25 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.93 %
+TeX                                45 hrs 7 mins         █▓░░░░░░░░░░░░░░░░░░░░░░░   06.82 %
 ```
 
 <!--END_SECTION:waka-->
